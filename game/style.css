@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0a1f14; }
+body {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  display: flex; justify-content: center; align-items: flex-start;
+  min-height: 100vh; padding: 12px;
+}
+#wrap { width: min(1280px, 100%); }
+#game {
+  display: block; width: 100%; height: auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.6);
+  background: #1d7a37;
+}
+#hint {
+  margin-top: 8px; text-align: center; color: #bfe6c8;
+  font-size: 14px; letter-spacing: .02em;
+}
